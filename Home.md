@@ -4,5 +4,9 @@ Welcome to the freemath wiki!
 
 裡面的內容，是老師們一面教學，一面改良而成的。
 
+教材部分免費分享。
+
 相關的教學方法。
-您可以搭配這本書[跟孩子一起玩數學](https://www.alearn.org.tw/%E5%87%BA%E7%89%88%E5%93%81%E6%8E%A8%E5%BB%A3)]
+
+您可以搭配這本書[跟孩子一起玩數學](https://www.alearn.org.tw/%E5%87%BA%E7%89%88%E5%93%81%E6%8E%A8%E5%BB%A3)
+使用，或是與[社團法人自主學習促進會](https://www.alearn.org.tw)聯絡，邀約相關的工作坊
