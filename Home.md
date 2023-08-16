@@ -4,7 +4,7 @@ Welcome to the freemath wiki!
 
 裡面的內容，是老師們一面教學，一面改良而成的。
 
-教材部分免費分享。
+教材部分免費分享。[學習地圖](https://github.com/bestian/freemath/wiki/%E5%AD%B8%E7%BF%92%E5%9C%B0%E5%9C%96%E7%9A%84%E7%94%A8%E6%B3%95)亦然。
 
 相關的教學方法。
 
